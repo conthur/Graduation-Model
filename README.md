@@ -1,0 +1,2 @@
+# Graduation Model
+The Graduation Model aimed to discover what factors influence student graduation at Bucknell. We developed a predictive machine learning model which sought to uncover trends in our data and examine possible barriers to graduation. Our feature engineering file is discluded from this repositiory due to the fact that it contains visualizations based upon sensistive student information.
